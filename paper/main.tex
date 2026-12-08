@@ -1,0 +1,78 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\IfFileExists{spanish.ldf}{\usepackage[spanish,es-nodecimaldot,es-noshorthands]{babel}}{%
+  \usepackage[english]{babel}%
+  \addto\captionsenglish{\renewcommand{\abstractname}{Resumen}\renewcommand{\refname}{Referencias}%
+  \renewcommand{\tablename}{Tabla}\renewcommand{\figurename}{Figura}\renewcommand{\contentsname}{Contenido}}}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{array,booktabs,tabularx,multirow}
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage[section]{placeins}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+\crefname{section}{sección}{secciones}\Crefname{section}{Sección}{Secciones}
+\crefname{subsection}{sección}{secciones}
+\crefname{table}{tabla}{tablas}\Crefname{table}{Tabla}{Tablas}
+\crefname{figure}{figura}{figuras}\Crefname{figure}{Figura}{Figuras}
+\crefname{lemma}{lema}{lemas}\crefname{theorem}{teorema}{teoremas}\crefname{proposition}{proposición}{proposiciones}
+\crefname{algocf}{algoritmo}{algoritmos}\Crefname{algocf}{Algoritmo}{Algoritmos}
+\crefname{appendix}{apéndice}{apéndices}\crefname{definition}{definición}{definiciones}
+
+\newtheorem{theorem}{Teorema}
+\newtheorem{lemma}[theorem]{Lema}
+\newtheorem{proposition}[theorem]{Proposición}
+\newtheorem{corollary}[theorem]{Corolario}
+\theoremstyle{definition}
+\newtheorem{definition}{Definición}
+\newtheorem{example}{Ejemplo}
+\theoremstyle{remark}
+\newtheorem*{remark}{Observación}
+\SetKwComment{Comment}{$\triangleright$\ }{}
+\SetAlgorithmName{Algoritmo}{algoritmo}{Lista de algoritmos}
+\SetKwInOut{Input}{Entrada}\SetKwInOut{Output}{Salida}
+\newcommand{\OPT}{\mathrm{OPT}}
+\newcommand{\tw}{\mathrm{tw}}
+\newcommand{\hyvc}{\textsc{HyVC}}
+\newcommand{\alg}[1]{\textsf{#1}}
+
+\title{\textbf{Vertex Cover en la práctica:}\\[2pt]
+\large tres paradigmas clásicos ---voraz, programación dinámica y aleatorizado---\\
+y un algoritmo híbrido construido a partir de su comparación}
+\author{Samuel Felipe Palacios Olaya \and Juan Diego Díaz Ávila\\[2pt]
+\small Universidad Nacional de Colombia --- Topics on Advanced Algorithms}
+\date{Noviembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\input{sections/01_introduccion}
+\input{sections/02_marco_teorico}
+\input{sections/03_voraz}
+\input{sections/04_dinamica}
+\input{sections/05_aleatorizado}
+\input{sections/06_comparacion}
+\input{sections/07_casos_prueba}
+\input{sections/08_hibrido}
+\input{sections/09_resultados}
+\input{sections/10_conclusiones}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\appendix
+\input{sections/A_codigo}
+
+\end{document}
