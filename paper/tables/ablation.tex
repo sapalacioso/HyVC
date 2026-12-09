@@ -1,0 +1,12 @@
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+ & \multicolumn{2}{c}{PACE 2017 (200)} & \multicolumn{2}{c}{Sintéticas (35)} & \multicolumn{2}{c}{PACE 2019$^\ddagger$} \\\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Variante & res. & $\sum t$ (s) & res. & $\sum t$ (s) & res. & $\sum t$ (s) \\\midrule
+\hyvc{} completo & 198 & 21 & 25 & 100 & 30 & 25 \\
+sin reducciones & 193 & 99 & 17 & 199 & 17 & 162 \\
+sin R4$'$ y R5 & 198 & 22 & 25 & 105 & 29 & 30 \\
+sin PD & 198 & 20 & 23 & 120 & 30 & 15 \\
+sin división & 198 & 22 & 25 & 100 & 30 & 25 \\
+sin MIS aleatorio & 198 & 21 & 25 & 100 & 30 & 24 \\
+\bottomrule\end{tabular}
+\caption{Ablación: se apaga una fase de \hyvc{} a la vez. ``res.'' es el número de instancias resueltas en 10\,s y $\sum t$ el tiempo total (una instancia no resuelta cuenta 10\,s). $^\ddagger$Las 30 instancias del PACE 2019 que \hyvc{} completo resuelve.}\label{tab:ablacion}\end{table}
