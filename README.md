@@ -43,7 +43,3 @@ python3 bench/cpsat_ref.py results/<ds>_need_ref.txt results/<ds>_cpsat.csv 60 2
 python3 bench/make_tables.py                # tablas y figuras -> paper/
 cd paper && latexmk -pdf main.tex
 ```
-
-## Versión anterior
-
-La primera versión del proyecto (Python, con greedy/PD/divide y vencerás/aleatorizado de Gao et al.) está en `python_v1/`.
